@@ -102,11 +102,11 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: Minh Hiếu
-- Mã học viên: (điền mã học viên)
+- Họ và tên: Đỗ Minh Hiếu
+- Mã học viên: 2A202603402
 - Lớp: K5 · Track 1
 - Nhóm: làm một mình
-- Thành viên nhóm: Minh Hiếu
+- Thành viên nhóm: Đỗ Minh Hiếu
 - Repo làm chung của nhóm: làm một mình
 - Sản phẩm AI của nhóm: Trợ lý AI đối soát hoá đơn và chứng từ thanh toán cho doanh nghiệp nhỏ: đọc hoá đơn, đề nghị thanh toán và đơn đặt hàng rồi báo lệch giá, lệch số lượng, hoá đơn trùng trước khi kế toán chi tiền.
 
