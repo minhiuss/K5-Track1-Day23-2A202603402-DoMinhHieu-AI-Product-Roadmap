@@ -102,13 +102,13 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Nhóm: <!-- Điền: tên hoặc số nhóm -->
-- Thành viên nhóm: <!-- Điền: chỉ họ tên, cách nhau bằng dấu ;. Làm một mình thì ghi tên mình -->
-- Repo làm chung của nhóm: <!-- Điền: link repo nhóm commit cuối buổi, hoặc ghi "làm một mình" -->
-- Sản phẩm AI của nhóm: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Minh Hiếu
+- Mã học viên: (điền mã học viên)
+- Lớp: K5 · Track 1
+- Nhóm: làm một mình
+- Thành viên nhóm: Minh Hiếu
+- Repo làm chung của nhóm: làm một mình
+- Sản phẩm AI của nhóm: Trợ lý AI đối soát hoá đơn và chứng từ thanh toán cho doanh nghiệp nhỏ: đọc hoá đơn, đề nghị thanh toán và đơn đặt hàng rồi báo lệch giá, lệch số lượng, hoá đơn trùng trước khi kế toán chi tiền.
 
 | Nhiệm vụ | File |
 |---|---|

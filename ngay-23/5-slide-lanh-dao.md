@@ -6,19 +6,19 @@
 
 | Ô | Nội dung |
 |---|---|
-| 1. Kết luận | <!-- Điền: một câu: làm gì, với ai, mục tiêu bằng số, ngày quyết định --> |
-| 2. Ba việc chính | <!-- Điền: Bây giờ: … · Tiếp theo: … · Sau này: … --> |
-| 3. Cần gì | <!-- Điền: người, tiền, dữ liệu, giờ của chuyên gia --> |
-| 4. Rủi ro lớn nhất | <!-- Điền: một rủi ro và cách kiểm chứng sớm --> |
-| 5. Khi nào xem lại | <!-- Điền: ngày 30/60/90 và khi có mô hình mới --> |
+| 1. Kết luận | Đưa trợ lý AI đối soát hoá đơn cho 20 doanh nghiệp nhỏ, mục tiêu AI tự chốt 50% số bộ và cắt 40% thời gian đối soát; ngày 60 giao Mức 1, ngày 90 quyết định lên Mức 2. |
+| 2. Ba việc chính | Bây giờ: bộ đề 300 ca, hồ sơ tuân thủ và đưa đối soát từ Mức 0 lên Mức 1. Tiếp theo: tóm tắt lý do lệch, tự nhắc nhà cung cấp, lên Mức 2. Sau này: bút toán nháp và dự báo dòng tiền, chỉ khi biên còn trên 60%. |
+| 3. Cần gì | 2 kỹ sư trong 3 tháng, 0,5 người phụ trách tuân thủ, 90 triệu một tháng chi phí cố định; 300 bộ chứng từ đã gán nhãn; 20 khách thử cho phép dùng chứng từ. |
+| 4. Rủi ro lớn nhất | Khách sợ lộ dữ liệu nhà cung cấp nên không cho AI đọc hoá đơn. Kiểm chứng sớm: ký mẫu đồng ý dữ liệu với 20 khách thử trước ngày 30. |
+| 5. Khi nào xem lại | Ngày 30 xem bộ đề; ngày 60 xét cổng Mức 1; ngày 90 quyết định Mức 2. Xem lại ngay khi có mô hình mới, giá mô hình đổi hoặc nền tảng lớn ra tính năng tương tự. |
 
 ## B · Slide
 
-- Link hoặc file slide: <!-- Điền: đường dẫn Google Slides/Canva ở chế độ ai có link đều xem được, hoặc file trong repo, ví dụ ngay-23/slide-lanh-dao.pdf hoặc [Slide](slide-lanh-dao.pdf) -->
+- Link hoặc file slide: ngay-23/slide-lanh-dao.pdf
 
 ## C · Tập trả lời hai câu hỏi của lãnh đạo
 
 | Câu hỏi | Câu trả lời của tôi |
 |---|---|
-| Bao giờ xong? | <!-- Điền: ngày giao cho tầng Bây giờ, ngày ra quyết định cho tầng Tiếp theo, tầng Sau này chỉ nêu điều kiện --> |
-| Nếu sai thì sao? | <!-- Điền: điều kiện dừng, khi nào báo trước, mức lỗ tối đa --> |
+| Bao giờ xong? | Ngày 60 giao Mức 1 cho 20 khách thử. Ngày 90 ra quyết định lên Mức 2 theo cổng đã chốt. Tầng Sau này không hứa ngày, chỉ nêu điều kiện: biên còn ≥ 60% và bút toán phải sửa < 3%. |
+| Nếu sai thì sao? | Hết tháng thứ 3 mà AI tự chốt dưới 30% hoặc kế toán phải sửa từ 15% thì dừng mở rộng, lùi về Mức 0. Báo trước vào ngày 60. Mức lỗ tối đa ước lượng 270 triệu, tức 3 tháng chi phí cố định. |
